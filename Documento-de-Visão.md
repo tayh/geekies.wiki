@@ -43,4 +43,13 @@ Esse documento se refere somente ao e-commerce "Geekies" para explicar e ajudar 
 |------------|------------------------------|
 | IHC        | Interação Humano Computador |
 
+## 2. Posicionamento
+### 2.1 Oportunidade de Negócios
+Atualmente, o comércio eletrônico vem crescido constantemente e o hábito de comprar pela internet vem se tornado comum no cotidiano das pessoas, consequentemente existem inúmeras lojas onlines que vendem grande variedades de produtos cobrindo vários nichos de consumo. A oportunidade de negócio é exatamente focar em apenas um nicho de consumidores, que no caso é uma área bem recente no mundo dos negócios, onde a venda de artigos é focada em um público que é fã de tecnologia, eletrônica, jogos eletrônicos ou de tabuleiro, histórias em quadrinhos, livros, filmes, animes e séries.
 
+### 2.2 Descrição do Problema<br>
+| O problema seria     | a dificuldade na compra de produtos mais alternativos, relacionado à tecnologia, games, séries e etc |
+|----------------------|------------------------------------------------------------------------------------------------------|
+| afeta                | pessoas que gostam de comprar artigos desse tipo                                                     |
+| cujo impacto é       | desmotivação ao usar determinadas lojas e desistência da compra                                      |
+| um boa solução seria | criar uma ótima experiência do usuário durante a compra                                              |
