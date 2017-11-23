@@ -1,8 +1,8 @@
-## Sumário
+# Sumário
 1. Introdução <br>
 1.1 Finalidade<br>
 1.2 Escopo<br>
-1.3 Visão Geral<br>
+1.3 Abreviações e acrônimos<br>
 2. Posicionamento<br>
 2.1 Oportunidade de Negócios<br>
 2.2 Descrição do Problema<br>
@@ -27,3 +27,20 @@
 7.1 Requisitos do Sistema<br>
 7.2 Requisitos de Desempenho<br>
 7.3 Requisitos Ambientais<br>
+
+## 1. Introdução
+
+### 1.1 Finalidade
+
+A finalidade deste documento é coletar, analisar e definir necessidades e recursos de nível superior do sistema de comércio eletrônico, Geekies. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades. O documento também tem como objetivo, estabelecer uma visão geral e clara do projeto para todos os envolvidos.
+
+### 1.2 Escopo
+
+Esse documento se refere somente ao e-commerce "Geekies" para explicar e ajudar na análise do projeto. Procurando solucionar os problemas apresentados e fazer com que o máximo de informações sejam apresentadas sobre o produto e seus envolvidos.
+
+### 1.3 Abreviações e acrônimos
+| Abreviação | Definição                    |
+|------------|------------------------------|
+| IHC        | Interação Humano Computador |
+
+
