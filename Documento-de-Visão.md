@@ -11,16 +11,10 @@
 3.1 Resumo dos Envolvidos<br>
 3.2 Resumo dos Usuários<br>
 3.3 Ambiente do Usuário<br>
-3.4 Perfis dos Envolvidos<br>
-3.4.1 Desenvolvedores<br>
-3.5 Perfis dos usuários<br>
-3.5.1 Funcionários<br>
-3.5.2 Organizadores de eventos<br>
-3.5.2 Consumidor comum<br>
-3.6 Principais Necessidades dos Usuários ou dos Envolvidos<br>
+3.4 Principais Necessidades dos Usuários ou dos Envolvidos<br>
 4. Visão geral do produto<br>
 4.1 Perspectiva do produto<br>
-4.2 Resumo dos recursos<br>
+4.2 Suposições e Dependências<br>
 5. Recursos<br>
 6. Restrições<br>
 7. Outros Requisitos do Produto<br>
@@ -62,4 +56,48 @@ Atualmente, o comércio eletrônico vem crescido constantemente e o hábito de c
 | O            | Geekies                               |
 | Que          | Segue as metas de usabilidade                       |
 | Diferente de | Outras lojas concorrentes                           |
-| Nosso Produto       | Possibilita uma melhor experiência de usuário                   |
+| Nosso Produto       | Possibilita uma melhor experiência de usuário          |
+
+## 3. Descrições dos Envolvidos e dos Usuários
+### 3.1 Resumo dos Envolvidos
+
+| Nome           | Descrição                                                | Responsabilidades                                                           |
+|----------------|----------------------------------------------------------|-----------------------------------------------------------------------------|
+| Desenvolvedora | Aluna da disciplina de IHC da Universidade de Brasília   | Desenvolver todo o projeto de usabilidade                                                 |
+| Professor      | Ministra a disciplina de IHC na Universidade de Brasília | Responsável por avaliar o processo de desenvolvimento e gerência do projeto |
+
+### 3.2 Resumo dos Usuários
+
+| Nome                           | Descrição                                   | Responsabilidades                                                                    |
+|--------------------------------|---------------------------------------------|--------------------------------------------------------------------------------------|
+| Clientes e potenciais clientes | Consumidores dos produtos fornecidos        | O usuário não possui nenhuma responsabilidade quanto à aplicação.                    |
+
+### 3.3 Ambiente do Usuário
+
+* O usuário poderá apenas acessar a aplicação por celular, pois o e-commerce é mobile.
+* O tempo gasto em cada tarefa depende da velocidade de internet do usuário.
+
+## 3.4 Principais Necessidades dos Usuários ou dos Envolvidos
+
+| Identificador de Necessidades | Descrição da necessidade                                      |
+|-------------------------------|---------------------------------------------------------------|
+| NC01                          | Facilidade de uso na compra de artigos no comércio eletrônico |
+| NC02                          | Boa experiência de usuário ao acessar o comércio eletrônico   |
+
+## 4. Visão geral do produto
+### 4.1 Perspectiva do produto
+
+O Geekis é uma loja online mobile que vende artigos para pessoas que gostam de tecnologia, séries, games e etc. Além de disponibilizar produtos como camisas, canecas, brinquedos, acessórios e etc, o objetivo é fazer o usuário se sentir feliz ao comprar os produtos. Tem-se a perspectiva de que seguindo certos princípios da usabilidade a loja pode se tornar uma boa opção para compras e agradar seu público-alvo.
+
+### 4.2 Suposições e Dependências
+
+* Os usuários necessitam de um sistema operacional Android ou IOS para ter acesso à loja.
+
+## 5. Recursos
+
+* **Cadastrar Usuário**: O sistema deverá permitir que o usuário se cadastre na loja
+* **Fazer login**: O sistema deverá permitir que o usuário faça login
+* **Efeturar compras**: O sistema deverá permitir que o usuário compre artigos na loja
+
+## 6. Restrições
+* O sistema será apenas em português.
