@@ -36,7 +36,7 @@ A finalidade deste documento é coletar, analisar e definir necessidades e recur
 
 ### 1.2 Escopo
 
-Esse documento se refere somente ao e-commerce "Geekies" para explicar e ajudar na análise do projeto. Procurando solucionar os problemas apresentados e fazer com que o máximo de informações sejam apresentadas sobre o produto e seus envolvidos.
+Esse documento se refere somente ao e-commerce "Geekies" e mais explicitamente sobre a usabilidade do comércio eletrônico, que é muito importante para manter uma boa experiência de usuário. Através desse documento vai ser possível analisar e obter informações necessárias para alcançar as metas de usabilidade que até então são negligenciadas por muitas lojas online atualmente. 
 
 ### 1.3 Abreviações e acrônimos
 | Abreviação | Definição                    |
@@ -52,4 +52,14 @@ Atualmente, o comércio eletrônico vem crescido constantemente e o hábito de c
 |----------------------|------------------------------------------------------------------------------------------------------|
 | afeta                | pessoas que gostam de comprar artigos desse tipo                                                     |
 | cujo impacto é       | desmotivação ao usar determinadas lojas e desistência da compra                                      |
-| um boa solução seria | criar uma ótima experiência do usuário durante a compra                                              |
+| um boa solução seria | criar uma ótima experiência do usuário durante a compra                                     |
+
+### 2.3 Sentença de Posição do Produto
+
+| Para         | Clientes e potenciais clientes                      |
+|--------------|-----------------------------------------------------|
+| Que          | Querem comprar artigos online com mais facilidade   |
+| O            | Geekies                               |
+| Que          | Segue as metas de usabilidade                       |
+| Diferente de | Outras lojas concorrentes                           |
+| Nosso Produto       | Possibilita uma melhor experiência de usuário                   |
