@@ -1,0 +1,1 @@
+[Início](https://github.com/tayh/geekies/wiki)
