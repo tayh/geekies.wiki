@@ -6,7 +6,7 @@
   * [2.1 Descrição do ambiente de trabalho do usuário](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#21-descri%C3%A7%C3%A3o-do-ambiente-de-trabalho-do-usu%C3%A1rio)
 * [3. Elementos de Interface](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#3-elementos-de-interface)
   * [3.1 Disposição espacial e grid](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#31-disposi%C3%A7%C3%A3o-espacial-e-grid)
-  * 3.2 Tipografia
+  * [3.2 Tipografia](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#32-tipografia)
   * 3.3 Símbolos não tipográficos
   * 3.4 Cores
 * 4. Elementos de interação
@@ -55,5 +55,12 @@ a) **SugarPunch**:
 ![SugarPunch](https://raw.githubusercontent.com/tayh/geekies/master/sugarpunch.png)
 
 [Link](https://www.dafont.com/pt/sugarpunch.font) da Fonte.
+
+### 3.3 Símbolos não tipográficos
+Os ícones utilizados no projeto foram tiradas do site [Flaticon](https://www.flaticon.com/). E o pacote utilizado foi o [Multimedia Collection](https://www.flaticon.com/packs/multimedia-collection) e nem todos ícones do pacote foram utilizados, apenas aqueles que entram no contexto do projeto.
+
+a) Multimedia Collection 
+
+![Icones](https://raw.githubusercontent.com/tayh/geekies/master/iconesgerais.png)
 
 
