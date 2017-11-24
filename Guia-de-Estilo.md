@@ -4,8 +4,8 @@
   * [1.3 Referências a documentos relevantes](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#13-refer%C3%AAncias-a-documentos-relevantes)
 * [2. Resultado de análise](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#2-resultado-de-an%C3%A1lise)
   * [2.1 Descrição do ambiente de trabalho do usuário](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#21-descri%C3%A7%C3%A3o-do-ambiente-de-trabalho-do-usu%C3%A1rio)
-* [3. Elementos de Interface]()
-  * 3.1 Disposição espacial e grid
+* [3. Elementos de Interface](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#3-elementos-de-interface)
+  * [3.1 Disposição espacial e grid](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#31-disposi%C3%A7%C3%A3o-espacial-e-grid)
   * 3.2 Tipografia
   * 3.3 Símbolos não tipográficos
   * 3.4 Cores
