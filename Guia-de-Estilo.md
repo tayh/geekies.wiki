@@ -4,7 +4,7 @@
   * [1.3 Referências a documentos relevantes](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#13-refer%C3%AAncias-a-documentos-relevantes)
 * [2. Resultado de análise](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#2-resultado-de-an%C3%A1lise)
   * [2.1 Descrição do ambiente de trabalho do usuário](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#21-descri%C3%A7%C3%A3o-do-ambiente-de-trabalho-do-usu%C3%A1rio)
-* 3. Elementos de Interface
+* [3. Elementos de Interface]()
   * 3.1 Disposição espacial e grid
   * 3.2 Tipografia
   * 3.3 Símbolos não tipográficos
@@ -39,3 +39,10 @@ O guia de estilo é formado por 5 principais tópicos:
 ## 2. Resultado de análise
 ### 2.1 Descrição do ambiente de trabalho do usuário
 O _Geekies_ é uma loja mobile que vende artigos relacionados à tecnologia, games, séries e etc. Então, o usuário deve ter um celular/tablet com os sistema operacionais Android ou IOS para poder utilizar a loja, além da conexão com a internet para pode acessar e comprar produtos no sistema.
+
+## 3. Elementos de Interface
+### 3.1 Disposição espacial e grid
+A interface do produto tem 3 principais pontos: 
+* **Navbar**: É a barra de navegação onde contém os elementos principais para usar as funcionalidades da aplicação.
+* **Área de conteúdo**: É onde fica os elementos do site (produtos) para venda e informações sobre o mesmo.
+* **Barra de pesquisa**: É onde o usuário pesquisa o produto que deseja comprar, e fica logo abaixo a navbar.
