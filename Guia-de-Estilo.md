@@ -9,8 +9,8 @@
   * [3.2 Tipografia](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#32-tipografia)
   * [3.3 Símbolos não tipográficos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#33-s%C3%ADmbolos-n%C3%A3o-tipogr%C3%A1ficos)
   * [3.4 Cores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#34-cores)
-* [4. Elementos de interação]()
-  * 4.1 Estilo de interação
+* [4. Elementos de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#4-elementos-de-intera%C3%A7%C3%A3o)
+  * [4.1 Estilo de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#41-estilo-de-intera%C3%A7%C3%A3o)
   * 4.2 Aceleradores
 * 5. Elementos de ação
   * 5.1 Preenchimento de campos
