@@ -114,12 +114,12 @@ Os tipos de telas para tarefas comuns no sistema serão baseadas nos casos de us
 ### 6.2 Sequências de diálogos
 O sistema sempre deve dar feedback para o usuário e uma das formas é enviando mensagens, há vários tipos de mensagens que o sistema pode enviar mas as principais são:
 
-* **Mensagens de erro**: Deve indicar o que está errado e ajudar o usuário a corrigir seus erros. Por exemplo:
+* **Mensagens de erro**: Deve indicar o que está errado e ajudar o usuário a corrigir seus erros. Por exemplo:<br>
 ![Erro](https://raw.githubusercontent.com/tayh/geekies/master/erros.png)
 
-* **Mensagens de Sucesso**: Deve indicar que a operação que o usuário fez foi completada com sucesso. Por exemplo:
+* **Mensagens de Sucesso**: Deve indicar que a operação que o usuário fez foi completada com sucesso. Por exemplo:<br>
 ![Sucesso](https://raw.githubusercontent.com/tayh/geekies/master/sucesso-erro.png)
 
-* **Mensagens de Atenção**: Deve indicar ao usuário que algo precisa de mais cuidado e atenção.
+* **Mensagens de Atenção**: Deve indicar ao usuário que algo precisa de mais cuidado e atenção. Por exemplo: <br>
 ![Atenção](https://raw.githubusercontent.com/tayh/geekies/master/atent.jpg)
 
