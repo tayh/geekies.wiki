@@ -12,7 +12,7 @@
 * [4. Elementos de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#4-elementos-de-intera%C3%A7%C3%A3o)
   * [4.1 Estilo de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#41-estilo-de-intera%C3%A7%C3%A3o)
   * [4.2 Aceleradores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#42-aceleradores)
-* [5. Elementos de ação]()
+* [5. Elementos de ação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#5-elementos-de-a%C3%A7%C3%A3o)
   * [5.1 Preenchimento de campos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#51-preenchimento-de-campos)
 * 6. Vocabulários e padrões
   * 6.1 Tipos de tela
