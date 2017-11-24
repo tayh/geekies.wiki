@@ -1,7 +1,7 @@
 * [1. Introdução](#1-introdução)
   * [1.1 Objetivo do documento](#11-objetivo-do-documento)
   * [1.2 Organização e conteúdo do guia de estilo](#12-organização-e-conteúdo-do-guia-de-estilo)
-  * 1.3 Referências a documentos relevantes
+  * [1.3 Referências a documentos relevantes](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#13-refer%C3%AAncias-a-documentos-relevantes)
 * 2. Resultado de análise
   * 2.1 Descrição do ambiente de trabalho do usuário
 * 3. Elementos de Interface
