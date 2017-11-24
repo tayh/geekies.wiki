@@ -35,3 +35,7 @@ O guia de estilo é formado por 5 principais tópicos:
 * **Fontes utilizadas na aplicação**. Disponível em: <https://www.dafont.com/pt/> Acesso em: 24 de novembro de 2017.
 * **Ícones**. Disponível em: <https://www.flaticon.com/> Acesso em: 24 de novembro de 2017.
 * BARBOSA, Simone Diniz Junqueiro, SILVA, Bruno Santana da, Interação Humano-Computador, 1a. Edição, Editora Campus, 2010.
+
+## 2. Resultado de análise
+### 2.1 Descrição do ambiente de trabalho do usuário
+O _Geekies_ é uma loja mobile que vende artigos relacionados à tecnologia, games, séries e etc. Então, o usuário deve ter um celular/tablet com os sistema operacionais Android ou IOS para poder utilizar a loja, além da conexão com a internet para pode acessar e comprar produtos no sistema.
