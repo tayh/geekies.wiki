@@ -11,9 +11,9 @@
   * [3.4 Cores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#34-cores)
 * [4. Elementos de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#4-elementos-de-intera%C3%A7%C3%A3o)
   * [4.1 Estilo de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#41-estilo-de-intera%C3%A7%C3%A3o)
-  * [4.2 Aceleradores]()
-* 5. Elementos de ação
-  * 5.1 Preenchimento de campos
+  * [4.2 Aceleradores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#42-aceleradores)
+* [5. Elementos de ação]()
+  * [5.1 Preenchimento de campos]()
 * 6. Vocabulários e padrões
   * 6.1 Tipos de tela
   * 6.2 Sequências de diálogos
@@ -87,3 +87,15 @@ Os principais aceleradores do sistema são os ícones, eles podem levar o usuár
 * **Ícone do carrinho de compras**: Ao clicar no ícone do carrinho o usuário é levado diretamente para os produtos que deseja comprar, e não precisa seguir nenhum fluxo específico pra conseguir chegar lá.
 
 <p align="center"><img src="https://raw.githubusercontent.com/tayh/geekies/master/carrinho.png"></p>
+
+## 5. Elementos de ação
+### 5.1 Preenchimento de campos
+
+O usuário terá que preencher campo com dados para pode realizar login ou fazer cadastro. Os seguintes campos serão exigidos.
+
+* Para cadastrar e fazer login:
+
+| Campo       | Formato | Obrigatoriedade | Valor  |
+|-------------|-----------|----------------|----------------|
+| Email      | String de até 32 caracteres      | Sim | Exemplo: exemplo@email.com |
+| Senha      | String de no minimo 6 caracteres | Sim | Exemplo: abc123  |
