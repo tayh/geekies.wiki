@@ -9,7 +9,7 @@
   * [3.2 Tipografia](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#32-tipografia)
   * [3.3 Símbolos não tipográficos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#33-s%C3%ADmbolos-n%C3%A3o-tipogr%C3%A1ficos)
   * [3.4 Cores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#34-cores)
-* 4. Elementos de interação
+* [4. Elementos de interação]()
   * 4.1 Estilo de interação
   * 4.2 Aceleradores
 * 5. Elementos de ação
@@ -68,4 +68,15 @@ a) Multimedia Collection
 Para a paleta de cores, foram escolhidas cores fortes e alegres, para representar a essência da loja e seus produtos.
 
 ![Cores](https://raw.githubusercontent.com/tayh/geekies/master/cores.png)
+
+## 4. Elementos de interação
+
+### 4.1 Estilo de interação
+
+O sistema permite os seguintes tipos de interação:
+
+* **Linguagem natural** - via texto: A linguagem única do sistema será o português.
+* **Menu**: Um menu contento as categorias de produto que o sistema vende.
+* **Preenchimento de formulários**: O usuário terá que preencher dados para se cadastrar na loja.
+* **Ícones**: O usuário poderá navegar na aplicação através de ícones que melhor presentam o contexto de determinada funcionalidade.
 
