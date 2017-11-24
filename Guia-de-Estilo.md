@@ -14,9 +14,9 @@
   * [4.2 Aceleradores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#42-aceleradores)
 * [5. Elementos de ação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#5-elementos-de-a%C3%A7%C3%A3o)
   * [5.1 Preenchimento de campos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#51-preenchimento-de-campos)
-* 6. Vocabulários e padrões
-  * 6.1 Tipos de tela
-  * 6.2 Sequências de diálogos
+* [6. Vocabulários e padrões](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#6-vocabul%C3%A1rios-e-padr%C3%B5es)
+  * [6.1 Tipos de tela](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#61-tipos-de-tela)
+  * [6.2 Sequências de diálogos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#62-sequ%C3%AAncias-de-di%C3%A1logos)
 
 ## 1. Introdução
 ### 1.1 Objetivo do documento
