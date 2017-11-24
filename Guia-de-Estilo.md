@@ -103,7 +103,7 @@ O usuário terá que preencher campo com dados para pode realizar login ou fazer
 ## 6. Vocabulários e padrões
 
 ### 6.1 Tipos de tela
-As telas mais comuns no sistema serão baseadas nos casos de uso:
+Os tipos de telas para tarefas comuns no sistema serão baseadas nos casos de uso e são separadas em:
 
 * Tela de Cadastro 
 * Tela com os produtos principais
