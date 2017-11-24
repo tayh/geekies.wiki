@@ -32,7 +32,7 @@ O guia de estilo é formado por 5 principais tópicos:
 
 ### 1.3 Referências a documentos relevantes
 
-* **Fontes utilizadas na aplicação**. Disponível em: <https://www.dafont.com/pt/> Acesso em: 24 de novembro de 2017.
+* **Fontes utilizadas na aplicação**. Disponível em: <https://www.dafont.com/pt> Acesso em: 24 de novembro de 2017.
 * **Ícones**. Disponível em: <https://www.flaticon.com/> Acesso em: 24 de novembro de 2017.
 * BARBOSA, Simone Diniz Junqueiro, SILVA, Bruno Santana da, Interação Humano-Computador, 1a. Edição, Editora Campus, 2010.
 
@@ -46,3 +46,11 @@ A interface do produto tem 3 principais pontos:
 * **Navbar**: É a barra de navegação onde contém os elementos principais para usar as funcionalidades da aplicação.
 * **Área de conteúdo**: É onde fica os elementos do site (produtos) para venda e informações sobre o mesmo.
 * **Barra de pesquisa**: É onde o usuário pesquisa o produto que deseja comprar, e fica logo abaixo a navbar.
+
+### 3.2 Tipografia 
+As fontes utilizadas nesse projeto foram tiradas do site [Dafont](https://www.dafont.com/pt). Elas foram usadas no logo e nos textos gerais da loja.
+
+a) **SugarPunch**:
+
+![SugarPunch](https://raw.githubusercontent.com/tayh/geekies/master/sugarpunch.png)
+
