@@ -1,3 +1,9 @@
+# 1. Introdução
+
+Este Plano de Iteração descreve os planos detalhados para a Iteração de Iniciação, elaboração e desenvolvimento do projeto de e-commerce "Geekies". É através desse plano que terá o cronograma de todas as atividades que será feita durante o ciclo de vida de usabilidade de Mayhew.
+
+# 2. Plano
+
 ## Iteração 1
 
 | Iniciação               	| Início 	| Fim   	|
@@ -31,3 +37,15 @@
 | Melhorias                             	| 27/10  	| 27/10 	|
 | Concluir Trabalho                     	| 27/10  	| 27/10 	|
 
+# 3. Caso de Uso
+Os casos de uso a serem desenvolvidos durante esta iteração são:
+
+* **UC01 Manter Usuário**: O sistema deverá permitir que o usuário se cadastre na loja
+* **UC02 Fazer login**: O sistema deverá permitir que o usuário faça login
+* **UC03 Visualizar Produtos**: O sistema deverá permitir que o usuário veja os produtos disponíveis na loja
+* **UC04 Efetuar compras**: O sistema deverá permitir que o usuário compre artigos na loja
+* **UC05 Cadastrar Produtos**: O sistema deverá permitir que o administrador cadastre produtos
+
+# 4. Critérios de Avaliação
+
+* A meta principal destas iterações é concluir a análise e o design dos casos de uso selecionados e desenvolver o protótipo final de alta qualidade.
