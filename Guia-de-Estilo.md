@@ -11,7 +11,7 @@
   * [3.4 Cores](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#34-cores)
 * [4. Elementos de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#4-elementos-de-intera%C3%A7%C3%A3o)
   * [4.1 Estilo de interação](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#41-estilo-de-intera%C3%A7%C3%A3o)
-  * 4.2 Aceleradores
+  * [4.2 Aceleradores]()
 * 5. Elementos de ação
   * 5.1 Preenchimento de campos
 * 6. Vocabulários e padrões
@@ -80,3 +80,10 @@ O sistema permite os seguintes tipos de interação:
 * **Preenchimento de formulários**: O usuário terá que preencher dados para se cadastrar na loja.
 * **Ícones**: O usuário poderá navegar na aplicação através de ícones que melhor presentam o contexto de determinada funcionalidade.
 
+### 4.2 Aceleradores
+
+Os principais aceleradores do sistema são os ícones, eles podem levar o usuário direto para objetivo principal. Por exemplo:
+
+* **Ícone do carrinho de compras**: Ao clicar no ícone do carrinho o usuário é levado diretamente para os produtos que deseja comprar, e não precisa seguir nenhum fluxo específico pra conseguir chegar lá.
+
+<p align="center"><img src="https://raw.githubusercontent.com/tayh/geekies/master/carrinho.png"></p>
