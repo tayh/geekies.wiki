@@ -3,3 +3,4 @@
 ***
 
 * [1. Documento de Visão](https://github.com/tayh/geekies/wiki/Documento-de-Vis%C3%A3o)
+* [2. Plano de Iteração](https://github.com/tayh/geekies/wiki/Plano-de-Itera%C3%A7%C3%A3o)
