@@ -7,7 +7,7 @@
 * [3. Elementos de Interface](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#3-elementos-de-interface)
   * [3.1 Disposição espacial e grid](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#31-disposi%C3%A7%C3%A3o-espacial-e-grid)
   * [3.2 Tipografia](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#32-tipografia)
-  * 3.3 Símbolos não tipográficos
+  * [3.3 Símbolos não tipográficos](https://github.com/tayh/geekies/wiki/Guia-de-Estilo#33-s%C3%ADmbolos-n%C3%A3o-tipogr%C3%A1ficos)
   * 3.4 Cores
 * 4. Elementos de interação
   * 4.1 Estilo de interação
