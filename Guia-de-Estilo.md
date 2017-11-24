@@ -99,3 +99,17 @@ O usuário terá que preencher campo com dados para pode realizar login ou fazer
 |-------------|-----------|----------------|----------------|
 | Email      | String de até 32 caracteres      | Sim | Exemplo: exemplo@email.com |
 | Senha      | String de no minimo 6 caracteres | Sim | Exemplo: abc123  |
+
+## 6. Vocabulários e padrões
+
+### 6.1 Tipos de tela
+As telas mais comuns no sistema serão baseadas nos casos de uso:
+
+* Tela de Cadastro 
+* Tela com os produtos principais
+* Tela de manter produto
+* Tela de Login
+* Tela do Carrinho
+
+### 6.2 Sequências de diálogos
+
