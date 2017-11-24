@@ -1,8 +1,7 @@
 * [1. Introdução](#1-introdução)
   * [1.1 Objetivo do documento](#11-objetivo-do-documento)
-  * 1.2 Organização e conteúdo do guia de estilo
-  * 1.3 Público-alvo de guia de estilos
-  * 1.4 Referências a documentos relevantes.
+  * [1.2 Organização e conteúdo do guia de estilo](#12-organização-e-conteúdo-do-guia-de-estilo)
+  * 1.3 Referências a documentos relevantes
 * 2. Resultado de análise
   * 2.1 Descrição do ambiente de trabalho do usuário
 * 3. Elementos de Interface
@@ -14,7 +13,7 @@
   * 4.1 Estilo de interação
   * 4.2 Aceleradores
 * 5. Elementos de ação
- * 5.1 Preenchimento de campos
+  * 5.1 Preenchimento de campos
 * 6. Vocabulários e padrões
   * 6.1 Tipos de tela
   * 6.2 Sequências de diálogos
@@ -22,3 +21,17 @@
 ## 1. Introdução
 ### 1.1 Objetivo do documento
 O objetivo do guia de estilo é agrupar os princípios e as diretrizes usadas para registrar as principais decisões de design decididas, de forma que elas sempre estejam guardadas para no futuro serem usadas na produção do produto final, que no caso do projeto atual é a loja e-commerce "Geekies".
+
+### 1.2 Organização e conteúdo do guia de estilo
+
+O guia de estilo é formado por 5 principais tópicos:
+* **Resultado da análise**: Onde se descreve toda a pesquisar em todo do usuário-alvo e seu ambiente de trabalho.
+* **Elementos de interface**: Onde se descreve e padroniza alguns elementos que estarão presente na interface do produto final.
+* **Elementos de interação**: Onde se descreve os estilos e os modos de interação que o usuário tem com o sistema.
+* **Vocabulários e padrões**: Onde se descreve e padroniza como será as mensagens de feedback ou de confirmação e etc.
+
+### 1.3 Referências a documentos relevantes
+
+* **Fontes utilizadas na aplicação**. Disponível em: <https://www.dafont.com/pt/> Acesso em: 24 de novembro de 2017.
+* **Ícones**. Disponível em: <https://www.flaticon.com/> Acesso em: 24 de novembro de 2017.
+* BARBOSA, Simone Diniz Junqueiro, SILVA, Bruno Santana da, Interação Humano-Computador, 1a. Edição, Editora Campus, 2010.
