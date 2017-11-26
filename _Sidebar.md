@@ -7,3 +7,4 @@
 * [3. Especificação Suplementar](https://github.com/tayh/geekies/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 * [4. Guia de Estilo](https://github.com/tayh/geekies/wiki/Guia-de-Estilo)
 * [5. StoryBoard](https://github.com/tayh/geekies/wiki/StoryBoard)
+* [6. Protótipos de Papel](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipo-de-Papel)
