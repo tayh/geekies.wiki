@@ -28,8 +28,51 @@ Antes de fazer o teste, os usuários tiveram que assinar os termos de consentime
 
 ### 2.2.3 Roteiro de Avaliação
 
+Os usuários tinham que realizar as seguintes tarefas:
 
+* Para cadastrar conta:
+  * Clicar no botão de criar conta
+  * Preencher formulário
+  * Clicar em cadastrar
+
+* Para comprar produto:
+  * Visualizar produto
+  * Adicionar produto no carrinho
+  * Ir para o carrinho
+  * Clicar em finalizar compra
+
+* Fazer login:
+  * Entrar na tela de login
+  * Preencher formulário
+  * Clicar em entrar 
+
+* Para cadastrar produto
+  * Entrar na tela de login
+  * Preencher formulário
+  * Clicar em entrar
+  * Clicar em cadastrar produto
+  * Preencher formulário com dados do produto
+  * Clicar em cadastrar
+
+* Buscar Produtos
+  * Pesquisar algo na barra de pesquisa (que já tenha sido "cadastrado" no sistema)
+  * Clicar no produto desejado
 
 ### 2.2.4 Dados Coletados
 
 Os dados coletados na Observação foram dados qualitativos, como críticas, opiniões e também foi anotado todos tipos de erro que o usuário cometia, mas sem uma análise mais quantitativa como tempo entre e tarefas e etc.
+
+# 3. Problemas encontrados
+
+* **Menu de categorias**: O menu fica exposto junto com os produtos, isso atrapalha a visualização e harmonia da loja.
+* **Página Inicial do Administrador**: Tem poucas opções e tem ambiguidade entre "Cadastrar Produto" e "Gerenciar Produto"
+* **Falta do ícone do carrinho de compras**: O carrinho de compra é um acelerador importante para ir diretamente pra compra desejada e finalizá-la, porém ele não se encontra em nenhum lugar pra ser clicado.
+* **Botão de comprar agora**: Botão não existe quando o usuário visualiza o produto e é necessário quando o usuário não deseja usar o carrinho
+* **Botão criar conta**: Não existe o botão de criar conta em nenhum lugar para que o usuário use
+
+# 4. Planejamento de Reprojeto
+
+* Criar versão 2.0 dos protótipos resolvendo os problemas
+* Menu Escondido: Usar o ícone "hambúrguer" para quando o usuário clicar o menu apareça
+* Página Inicial do Administrador: Criar um menu mais elaborado para que seja mais entendível
+* Adicionar Botões faltantes
