@@ -6,7 +6,7 @@ Analisar como o usuário interage com primeiro protótipo do modelo conceitual d
 
 # 2. Métodos Utilizados
 ## 2.1 Inspeção 
-A avaliadora inspecionou todos os [protótipos 1.0](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipos-de-Papel-1.0) para tentar prever e identificar problemas de experiência de usuário. Como a avaliadora tinha experiência com compras online, foi fácil identificar alguns problemas que tinham no protótipo, além de se por no lugar do usuário a avaliadora analisou outras lojas online com o intuito de verificar padrões para manter a consistência no próprio sistema.
+A avaliadora inspecionou todos os [protótipos 2.0](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipos-de-Papel-2.0) para tentar prever e identificar problemas de experiência de usuário. Como a avaliadora tinha experiência com compras online, foi fácil identificar alguns problemas que tinham no protótipo, além de se por no lugar do usuário a avaliadora analisou outras lojas online com o intuito de verificar padrões para manter a consistência no próprio sistema.
 
 ### 2.1.1 Dados Coletados
 
