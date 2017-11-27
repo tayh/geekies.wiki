@@ -97,6 +97,7 @@ O Geekis é uma loja online mobile que vende artigos para pessoas que gostam de 
 * **UC03 Visualizar Produtos**: O sistema deverá permitir que o usuário veja os produtos disponíveis na loja
 * **UC04 Efetuar compras**: O sistema deverá permitir que o usuário compre artigos na loja
 * **UC05 Cadastrar Produtos**: O sistema deverá permitir que o administrador cadastre produtos
+* **UC06 Buscar Produto**: O sistema deverá permitir que o usuário pesquise produtos na loja
 
 ## 6. Restrições
 * O sistema será apenas em português.
