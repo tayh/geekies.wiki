@@ -1,4 +1,4 @@
-# Protótipos Avaliados: [Protótipo de Alta Fidelidade](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
+# Protótipos Avaliados: [Protótipos de Alta Fidelidade](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade)
 
 # 1. Objetivo da Avaliação
 
