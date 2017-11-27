@@ -1,1 +1,74 @@
-hoho
+# Protótipos Avaliados: [Segunda Versão](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipos-de-Papel-2.0)
+
+# 1. Objetivo da Avaliação
+
+Analisar como o usuário interage com primeiro protótipo do modelo conceitual do sistema. Através da análise será possível identificar problemas e erros que os usuário tem com o conceito do sistema atual e também comparar com outros designs parecidos. O escopo da avaliação se limita aos casos de uso identificados no [Documento de Visão](https://github.com/tayh/geekies/wiki/Documento-de-Vis%C3%A3o).
+
+# 2. Métodos Utilizados
+## 2.1 Inspeção 
+A avaliadora inspecionou todos os [protótipos 1.0](https://github.com/tayh/geekies/wiki/Prot%C3%B3tipos-de-Papel-1.0) para tentar prever e identificar problemas de experiência de usuário. Como a avaliadora tinha experiência com compras online, foi fácil identificar alguns problemas que tinham no protótipo, além de se por no lugar do usuário a avaliadora analisou outras lojas online com o intuito de verificar padrões para manter a consistência no próprio sistema.
+
+### 2.1.1 Dados Coletados
+
+Os dados que foram coletados na inspeção são dados qualitativos, onde a avaliadora procurou entender e analisar o uso do sistema se passando por um usuário real. 
+
+## 2.2 Observação
+
+Foram selecionado dois usuários para usar os protótipos de papel, a avaliadora observou todas as ações dos usuários para identificar qualquer erro ou inconsistência no uso do sistema.
+
+### 2.2.1 Perfil dos usuários e avaliador
+
+**Avaliadora**: Desenvolvedora do projeto e aluna da disciplina de IHC - Interação Humano computador da Universidade de Brasília no curso de Engenharia de Software.
+
+**Usuários**: Os participantes foram escolhidos sem restrição de sexo, e estão com idade entre 18 e 30 anos e possuem experiência com compras online.
+
+### 2.2.2 Termos de Consentimento
+
+Antes de fazer o teste, os usuários tiveram que assinar os termos de consentimento a seguir:
+
+### 2.2.3 Roteiro de Avaliação
+
+Os usuários tinham que realizar as seguintes tarefas:
+
+* Para cadastrar conta:
+  * Clicar no botão de criar conta
+  * Preencher formulário
+  * Clicar em cadastrar
+
+* Para comprar produto:
+  * Visualizar produto
+  * Adicionar produto no carrinho
+  * Ir para o carrinho
+  * Clicar em finalizar compra
+
+* Fazer login:
+  * Entrar na tela de login
+  * Preencher formulário
+  * Clicar em entrar 
+
+* Para cadastrar acessório
+  * Entrar na tela de login
+  * Preencher formulário
+  * Clicar em entrar
+  * Clicar em catálogo
+  * Clicar em acessórios
+  * Clicar em cadastrar novo acessório
+  * Preencher formulário
+  * Fazer Upload das imagens
+  * Clicar em cadastrar
+
+* Buscar Produtos
+  * Pesquisar algo na barra de pesquisa (que já tenha sido "cadastrado" no sistema)
+  * Clicar no produto desejado
+
+### 2.2.4 Dados Coletados
+
+Os dados coletados na Observação foram dados qualitativos, como críticas, opiniões e também foi anotado todos tipos de erro que o usuário cometia, mas sem uma análise mais quantitativa como tempo entre e tarefas e etc.
+
+# 3. Problemas encontrados
+
+Não foi encontrado nenhum problema, tanto pelos usuário de teste, quanto pela avaliadora. Já é possível prosseguir para a próxima etapa.
+
+# 4. Planejamento de Reprojeto
+
+* O próximo passo é fazer o protótipo de alta fidelidade através dos protótipos de papel versão 2.0.
