@@ -48,13 +48,17 @@ A interface do produto tem 3 principais pontos:
 * **Barra de pesquisa**: É onde o usuário pesquisa o produto que deseja comprar, e fica logo abaixo a navbar.
 
 ### 3.2 Tipografia 
-As fontes utilizadas nesse projeto foram tiradas do site [Dafont](https://www.dafont.com/pt). Elas foram usadas no logo e nos textos gerais da loja.
+As fontes utilizadas nesse projeto foram tiradas do site [Dafont](https://www.dafont.com/pt). 
 
-a) **SugarPunch**:
+a) **SugarPunch**: Foi usada no logo da loja.
 
 ![SugarPunch](https://raw.githubusercontent.com/tayh/geekies/master/sugarpunch.png)
 
 [Link](https://www.dafont.com/pt/sugarpunch.font) da Fonte.
+
+b) **Helvetica**: Foi usado nos textos gerais da loja.
+
+![Heveltica](https://www.solopress.com/blog/wp-content/uploads/2011/02/helvetica-best-font-to-use.png)
 
 ### 3.3 Símbolos não tipográficos
 Os ícones utilizados no projeto foram tiradas do site [Flaticon](https://www.flaticon.com/). E o pacote utilizado foi o [Multimedia Collection](https://www.flaticon.com/packs/multimedia-collection) e nem todos ícones do pacote foram utilizados, apenas aqueles que entram no contexto do projeto.
@@ -105,11 +109,13 @@ O usuário terá que preencher campo com dados para pode realizar login ou fazer
 ### 6.1 Tipos de tela
 Os tipos de telas para tarefas comuns no sistema serão baseadas nos casos de uso e são separadas em:
 
-* Tela de Cadastro 
-* Tela com os produtos principais
-* Tela de manter produto
+* Tela de Cadastro de conta
+* Tela inicial 
+* Tela de cadastrar produtos
 * Tela de Login
 * Tela do Carrinho
+* Tela inicial do administrador
+* Tela de visualização do produto
 
 ### 6.2 Sequências de diálogos
 O sistema sempre deve dar feedback para o usuário e uma das formas é enviando mensagens, há vários tipos de mensagens que o sistema pode enviar mas as principais são:
