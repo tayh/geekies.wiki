@@ -35,5 +35,11 @@ Quant-UX é uma ferramente gratuita online, onde é possível fazer protótipos 
 # Cadastro de acessórios
 ![Cadastro de Acessórios](https://raw.githubusercontent.com/tayh/geekies/master/prot%C3%B3tipoaltafidelidade/Administrador/Cadastrar%20Acess%C3%B3rio.png)
 
+# Menu Usuário
 
+![Menu usuário](https://raw.githubusercontent.com/tayh/geekies/master/prot%C3%B3tipoaltafidelidade/usu%C3%A1rio/menu%20usu%C3%A1rio.png)
+
+# Menu Administrador
+
+![Menu Admin](https://raw.githubusercontent.com/tayh/geekies/master/prot%C3%B3tipoaltafidelidade/Administrador/menuadmin.png)
 
