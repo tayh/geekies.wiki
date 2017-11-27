@@ -6,21 +6,21 @@ Analisar por completo o protótipo de alta fidelidade, verificar se ele está de
 
 # 2. Métodos Utilizados
 
-## 2.2 Observação e Entrevista
+## 2.1 Observação e Entrevista
 
 Foram selecionado dois usuários para usar os protótipos de alta fidelidade, a avaliadora observou todas as ações dos usuários para identificar qualquer erro ou inconsistência no uso do sistema e também fez perguntas após a observação para saber a opinião do usuário.
 
-### 2.2.1 Perfil dos usuários e avaliador
+### 2.1.1 Perfil dos usuários e avaliador
 
 **Avaliadora**: Desenvolvedora do projeto e aluna da disciplina de IHC - Interação Humano computador da Universidade de Brasília no curso de Engenharia de Software.
 
 **Usuários**: Os participantes foram escolhidos sem restrição de sexo, e estão com idade entre 18 e 30 anos e possuem experiência com compras online.
 
-### 2.2.2 Termos de Consentimento
+### 2.1.2 Termos de Consentimento
 
 Antes de fazer o teste, os usuários tiveram que assinar os termos de consentimento a seguir:
 
-### 2.2.3 Roteiro de Avaliação
+### 2.1.3 Roteiro de Avaliação
 
 Os usuários tinham que realizar as seguintes tarefas:
 
@@ -55,7 +55,7 @@ Os usuários tinham que realizar as seguintes tarefas:
   * Pesquisar algo na barra de pesquisa (que já tenha sido "cadastrado" no sistema)
   * Clicar no produto desejado
 
-### 2.2.4 Dados Coletados
+### 2.1.4 Dados Coletados
 
 Os dados coletados na Observação foram dados qualitativos, como críticas, opiniões e também foi anotado todos tipos de erro que o usuário cometia, mas sem uma análise mais quantitativa como tempo entre e tarefas e etc.
 
