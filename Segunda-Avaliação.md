@@ -71,4 +71,4 @@ Não foi encontrado nenhum problema, tanto pelos usuário de teste, quanto pela 
 
 # 4. Planejamento de Reprojeto
 
-* O próximo passo é fazer o protótipo de alta fidelidade através dos protótipos de papel versão 2.0.
+O próximo passo é fazer o protótipo de alta fidelidade através dos protótipos de papel versão 2.0.
