@@ -67,7 +67,7 @@ a) Multimedia Collection
 
 Para a paleta de cores, foram escolhidas cores fortes e alegres, para representar a essência da loja e seus produtos.
 
-![Cores](https://raw.githubusercontent.com/tayh/geekies/master/cores.png)
+![Cores](https://raw.githubusercontent.com/tayh/geekies/master/cores2.png)
 
 ## 4. Elementos de interação
 
