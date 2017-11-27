@@ -50,6 +50,7 @@
 * **UC03 Visualizar Produtos**: O sistema deverá permitir que o usuário veja os produtos disponíveis na loja
 * **UC04 Efetuar compras**: O sistema deverá permitir que o usuário compre artigos na loja
 * **UC05 Cadastrar Produtos**: O sistema deverá permitir que o administrador cadastre produtos
+* **UC06 Buscar Produto**: O sistema deverá permitir que o usuário pesquise produtos na loja
 
 ## 3. Usabilidade
 
